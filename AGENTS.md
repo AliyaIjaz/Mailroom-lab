@@ -7,6 +7,7 @@ It reads the subscribers, checks an issue, and sends it to a practice mail serve
 
 - Use uv for everything: running code, adding packages, and managing Python.
 - Never use a real person's email address. Use `@example.com` addresses, and `@resend.dev` addresses for practice sends.
+- Keep API keys and other secrets only in a `.env` file. Never commit, print, or paste them into code.
 - Commit and push after every step.
 
 ## How I learn
