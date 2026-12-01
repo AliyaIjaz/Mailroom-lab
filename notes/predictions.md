@@ -1,4 +1,4 @@
 # Predictions
 
-Newsletter: **BigMug Coffee**
+Newsletter: **BigMug Coffee Club**
 
